@@ -136,3 +136,8 @@ supabase/
 - File uploads with text extraction
 - Stronger re-authentication for the Emergency Vault
 - Automated tests
+
+ Author
+ 
+ PALLI TULASIRAM
+ https://linkedin.com/in/tulasi-ram-54029a24b | https://github.com/PALLITULASIRAM
